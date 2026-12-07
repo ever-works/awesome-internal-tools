@@ -6,7 +6,7 @@ A curated directory of internal-tool, admin-panel and low-code app builders (Ret
 
 - [Low Code App Platforms (38)](#low-code-app-platforms)
 - [Workflow Apps (5)](#workflow-apps)
-- [AI App Builders For Internal Tools (9)](#ai-app-builders-for-internal-tools)
+- [AI App Builders For Internal Tools (10)](#ai-app-builders-for-internal-tools)
 - [Database UIs (20)](#database-uis)
 - [Internal Tool Builders (14)](#internal-tool-builders)
 - [Open Source Admin Panels (10)](#open-source-admin-panels)
@@ -64,6 +64,7 @@ A curated directory of internal-tool, admin-panel and low-code app builders (Ret
 ## AI App Builders For Internal Tools
 
 - [Agentivity](https://www.agentivity.io) - Build teams of AI agents and workflows without code. Each agent has its own role, information, and tools, with a manager agent that can split work and a person who can approve before anything goes out. Can be hosted or self-hosted with Docker. ([Read more](/details/agentivity.md)) `AI Powered` `Self Hosted` `Workflow Apps`
+- [Greta](https://greta.sh) - AI app builder from Quest Labs that turns a chat description into a full-stack internal tool or app with database, authentication and access rules, deployed to a live URL. Pricing: free plan with paid plans. ([Read more](/details/greta.md)) `ai` `app-builder` `full-stack` `Database` `Freemium`
 - [Kliv](https://kliv.dev) - Describe an app in chat and get a working, hosted web app with a database, sign-in, payments and email built in. Free plan; Pro is $19/month. ([Read more](/details/kliv.md)) `AI Powered` `Chat To App` `Hosted` `Freemium`
 - [LLMGraph](https://llmgraph.ai) - No-code visual builder for LLM/AI workflows: turn docs and models into RAG chatbots and AI agents, then deploy each to a REST API and an embeddable chat widget in one click. ([Read more](/details/llmgraph.md)) `AI Powered` `No Code`
 - [Shogo](https://shogo.ai) - Open-source platform for building AI agents that read from your systems, take actions, and run workflows end to end. TypeScript monorepo, self-hostable; SDK and client libraries MIT-licensed with server components AGPL-3.0. ([Read more](/details/shogo.md)) `Open Source` `Self Hosted` `AI Powered` `TypeScript`
